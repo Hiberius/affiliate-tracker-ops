@@ -46,9 +46,9 @@ python3 scripts/track.py inspect "https://t.example/click?clickid=__CID__&s1="
 
 # 2. Where does the click id die?
 python3 scripts/track.py chain \
-  ad=https://t.example/click?clickid=abc123 \
-  lp=https://lander.example/?clickid=abc123 \
-  offer=https://offer.example/?aff_sub=abc123 \
+  "ad=https://t.example/click?clickid=abc123" \
+  "lp=https://lander.example/?clickid=abc123" \
+  "offer=https://offer.example/?aff_sub=abc123" \
   --param clickid
 
 # 3. Is the postback template valid?
